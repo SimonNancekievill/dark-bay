@@ -4,7 +4,7 @@ NestJS API for auctions, offers and users, with Postgres (TypeORM) and JWT login
 
 ## Requirements
 
-- Node 24 (see `.nvmrc`)
+- Node 26 (see `.nvmrc`)
 - pnpm (`brew install pnpm`)
 - Docker, for the local Postgres database (or any other Postgres)
 
